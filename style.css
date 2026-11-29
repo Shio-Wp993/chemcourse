@@ -7,6 +7,27 @@ body {
   line-height: 1.6;
 }
 
+th {
+    background: var(--accent);
+    color: #fff;
+    text-align: left;
+    padding: 10px 12px;
+    font-weight: 600;
+  }
+  td { padding: 10px 12px; border-top: 1px solid var(--border); vertical-align: top; }
+  tr:hover td { background: #fafbff; }
+  .num { font-weight: 700; color: var(--accent); white-space: nowrap; width: 48px; }
+  .lvl { white-space: nowrap; color: var(--muted); font-size: 13px; width: 110px; }
+  .pills { margin-top: 28px; display: flex; flex-wrap: wrap; gap: 10px; }
+  .pill {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 6px 14px;
+    font-size: 14px;
+    box-shadow: 0 1px 2px rgba(0,0,0,.05);
+  }
+
 table {
     width: 100%;
     border-collapse: collapse;
