@@ -336,3 +336,10 @@ main {
   background: rgba(255, 255, 255, 0.75);
 }
 
+/* Таблицы на телефоне: прокрутка вбок вместо растягивания страницы */
+table {
+  display: block;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
